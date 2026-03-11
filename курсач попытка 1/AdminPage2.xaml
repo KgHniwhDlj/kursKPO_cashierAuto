@@ -1,0 +1,60 @@
+﻿<Page
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:local="clr-namespace:курсач_попытка_1"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      x:Class="курсач_попытка_1.AdminPage2"
+      mc:Ignorable="d"
+      d:DesignHeight="626" d:DesignWidth="1280"
+      Title="Управление Продажами">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto">
+        <Grid Background="#FFB9C0DD">
+            <StackPanel Orientation="Vertical" Margin="10">
+                <StackPanel Orientation="Horizontal" Margin="10">
+                    <TextBlock Text="Поиск: " FontWeight="Bold" VerticalAlignment="Center"/>
+                    <TextBox x:Name="SearchTextBox" Width="200" Margin="10,0,0,0" TextChanged="SearchTextBox_TextChanged"/>
+                    <TextBlock Text="Сортировка: " FontWeight="Bold" VerticalAlignment="Center" Margin="20,0,0,0"/>
+                    <ComboBox x:Name="SortComboBox" Width="200" Margin="10,0,0,0" SelectionChanged="SortComboBox_SelectionChanged">
+                        <ComboBoxItem Content="ID сделки"/>
+                        <ComboBoxItem Content="ID покупателя"/>
+                        <ComboBoxItem Content="ID продавца"/>
+                        <ComboBoxItem Content="Общая стоимость покупки"/>
+                        <ComboBoxItem Content="Итоговая сумма"/>
+                        <ComboBoxItem Content="Дата продажи"/>
+                        <ComboBoxItem Content="Тип взаимодействия"/>
+                    </ComboBox>
+                    <CheckBox x:Name="DescendingCheckBox" Content="По убыванию" Margin="10,0,0,0" VerticalAlignment="Center" Checked="DescendingCheckBox_Checked" Unchecked="DescendingCheckBox_Unchecked"/>
+                </StackPanel>
+                <DataGrid Name="SalesDataGrid" AutoGenerateColumns="False" CanUserAddRows="False" Margin="10" ItemsSource="{Binding Sales}">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="ID сделки" Binding="{Binding idChek}" Width="150"/>
+                        <DataGridTextColumn Header="ID покупателя" Binding="{Binding idClient}" Width="150"/>
+                        <DataGridTextColumn Header="ID продавца" Binding="{Binding idSalesman}" Width="150"/>
+                        <DataGridTextColumn Header="Общая стоимость покупки, руб." Binding="{Binding Sum}" Width="200"/>
+                        <DataGridTextColumn Header="Итоговая сумма, руб." Binding="{Binding ResSum}" Width="150"/>
+                        <DataGridTextColumn Header="Дата продажи" Binding="{Binding SaleDate}" Width="200"/>
+                        <DataGridTextColumn Header="Тип взаимодействия" Binding="{Binding InteractionType}" Width="150"/>
+                    </DataGrid.Columns>
+                    <DataGrid.RowStyle>
+                        <Style TargetType="DataGridRow">
+                            <Setter Property="Background" Value="White"/>
+                            <Setter Property="Foreground" Value="Black"/>
+                        </Style>
+                    </DataGrid.RowStyle>
+                    <DataGrid.ColumnHeaderStyle>
+                        <Style TargetType="DataGridColumnHeader">
+                            <Setter Property="Background" Value="#FF673AB7"/>
+                            <Setter Property="Foreground" Value="white"/>
+                            <Setter Property="FontWeight" Value="Bold"/>
+                            <Setter Property="FontSize" Value="14"/>
+                        </Style>
+                    </DataGrid.ColumnHeaderStyle>
+                </DataGrid>
+            </StackPanel>
+            <Button Content="Редактировать продажу" HorizontalAlignment="Left" VerticalAlignment="Top" Click="Button_Click" Margin="1070,15,0,0"/>
+        </Grid>
+    </ScrollViewer>
+</Page>

@@ -1,0 +1,56 @@
+﻿<Page xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+xmlns:local="clr-namespace:курсач_попытка_1"
+xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes" x:Class="курсач_попытка_1.AdminPage51"
+mc:Ignorable="d" 
+d:DesignHeight="626" d:DesignWidth="1280"
+      Title="Управление Пользователями">
+    <Grid Background="#FFB9C0DD">
+        <StackPanel Orientation="Vertical" Margin="10">
+            <StackPanel Orientation="Horizontal" Margin="10">
+                <TextBlock Text="Поиск: " FontWeight="Bold" VerticalAlignment="Center"/>
+                <TextBox x:Name="SearchTextBox" Width="200" Margin="10,0,0,0" TextChanged="SearchTextBox_TextChanged"/>
+                <TextBlock Text="Сортировка: " FontWeight="Bold" VerticalAlignment="Center" Margin="20,0,0,0"/>
+                <ComboBox x:Name="SortComboBox" Width="200" Margin="10,0,0,0" SelectionChanged="SortComboBox_SelectionChanged">
+                    <ComboBoxItem Content="ID"/>
+                    <ComboBoxItem Content="Имя"/>
+                    <ComboBoxItem Content="Почта"/>
+                    <ComboBoxItem Content="Логин"/>
+                    <ComboBoxItem Content="Должность"/>
+                </ComboBox>
+                <CheckBox x:Name="DescendingCheckBox" Content="По убыванию" Margin="10,0,0,0" VerticalAlignment="Center" Checked="DescendingCheckBox_Checked" Unchecked="DescendingCheckBox_Unchecked"/>
+            </StackPanel>
+            <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto" Margin="0,71,0,0">
+                <StackPanel Width="1280">
+                    <DataGrid Name="UsersDataGrid" AutoGenerateColumns="False" CanUserAddRows="False" Margin="10" Width="1024" ItemsSource="{Binding Users}">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="150"/>
+                            <DataGridTextColumn Header="Имя" Binding="{Binding имя}" Width="200"/>
+                            <DataGridTextColumn Header="Почта" Binding="{Binding почта}" Width="200"/>
+                            <DataGridTextColumn Header="Логин" Binding="{Binding логин}" Width="200"/>
+                            <DataGridTextColumn Header="Должность" Binding="{Binding должность}" Width="200"/>
+                        </DataGrid.Columns>
+                        <DataGrid.RowStyle>
+                            <Style TargetType="DataGridRow">
+                                <Setter Property="Background" Value="White"/>
+                                <Setter Property="Foreground" Value="Black"/>
+                            </Style>
+                        </DataGrid.RowStyle>
+                        <DataGrid.ColumnHeaderStyle>
+                            <Style TargetType="DataGridColumnHeader">
+                                <Setter Property="Background" Value="#FF673AB7"/>
+                                <Setter Property="Foreground" Value="white"/>
+                                <Setter Property="FontWeight" Value="Bold"/>
+                                <Setter Property="FontSize" Value="14"/>
+                            </Style>
+                        </DataGrid.ColumnHeaderStyle>
+                    </DataGrid>
+                </StackPanel>
+            </ScrollViewer>
+            
+        </StackPanel>
+        <Button Content="Редактировать пользователя" HorizontalAlignment="Left" VerticalAlignment="Top" Click="EditUserButton_Click" Margin="1046,15,0,0"/>
+    </Grid>
+</Page>

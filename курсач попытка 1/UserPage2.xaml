@@ -1,0 +1,42 @@
+﻿<Page
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:курсач_попытка_1"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes" x:Class="курсач_попытка_1.UserPage2"
+      mc:Ignorable="d" 
+      d:DesignHeight="626" d:DesignWidth="1280"
+      Title="UserPage2">
+
+    <Grid Background="#FFB9C0DD">
+
+
+
+        <Button Width="205" VerticalAlignment="Top" Margin="1065,399,0,0" Height="42" HorizontalAlignment="Left" FontSize="16" FontFamily="Century Gothic" Foreground="#DD000000" Content="Добавить продукт" Click="Button_Click" BorderThickness="1,1,1,1" BorderBrush="#FF6981B4" Background="AliceBlue"/>
+        <TextBox x:Name="название" materialDesign:HintAssist.Hint="Введите название" HorizontalAlignment="Left" Height="43" Margin="1065,95,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="205" FontSize="16"/>
+        <TextBlock HorizontalAlignment="Right"  Margin="0,38,47,0" TextWrapping="Wrap" Text="Заполнение склада" VerticalAlignment="Top" Height="52" Width="132" FontFamily="Century Gothic" FontSize="20" Background="AliceBlue"/>
+        <TextBlock x:Name="exejk"  HorizontalAlignment="Left" Margin="10,36,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="112" Height="404"/>
+        <TextBlock x:Name="exejk2"  HorizontalAlignment="Left" Margin="127,36,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="112" Height="404"/>
+        <TextBlock x:Name="exejk3"  HorizontalAlignment="Left" Margin="239,36,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="112" Height="404"/>
+        <TextBlock x:Name="exejk4"  HorizontalAlignment="Left" Margin="356,34,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="112" Height="404"/>
+        <TextBlock HorizontalAlignment="Right"  Margin="0,3,1214,0" TextWrapping="Wrap" Text="ID" VerticalAlignment="Top" Height="31" Width="Auto" FontFamily="Century Gothic" FontSize="13"/>
+        <TextBlock HorizontalAlignment="Right"  Margin="0,3,1059,0" TextWrapping="Wrap" Text="Тип продукта" VerticalAlignment="Top" Height="28" Width="94" FontFamily="Century Gothic" FontSize="13"/>
+        <TextBlock HorizontalAlignment="Right"  Margin="0,4,949,0" TextWrapping="Wrap" Text="Стоимость" VerticalAlignment="Top" Height="31" Width="Auto" FontFamily="Century Gothic" FontSize="13"/>
+        <TextBlock HorizontalAlignment="Right"  Margin="0,3,844,0" TextWrapping="Wrap" Text="Скидки" VerticalAlignment="Top" Height="31" Width="Auto" FontFamily="Century Gothic" FontSize="13"/>
+        <TextBlock x:Name="exejk5"  HorizontalAlignment="Left" Margin="473,36,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="112" Height="404"/>
+        <TextBlock HorizontalAlignment="Right"  Margin="0,3,714,0" TextWrapping="Wrap" Text="Количество" VerticalAlignment="Top" Height="31" Width="Auto" FontFamily="Century Gothic" FontSize="13"/>
+        <TextBlock x:Name="exejk6"  HorizontalAlignment="Left" Margin="590,36,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="112" Height="404"/>
+        <TextBlock HorizontalAlignment="Center"  Margin="0,3,0,0" TextWrapping="Wrap" Text="Жанр" VerticalAlignment="Top" Height="31" Width="Auto" FontFamily="Century Gothic" FontSize="13" RenderTransformOrigin="-0.024,0.377"/>
+        <TextBox x:Name="тип_продукта" materialDesign:HintAssist.Hint="Введите тип" HorizontalAlignment="Left" Height="42" Margin="1066,142,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="205" FontSize="16"/>
+        <TextBox x:Name="стоимость" materialDesign:HintAssist.Hint="Введите стоимость" HorizontalAlignment="Left" Height="42" Margin="1066,188,0,0"  VerticalAlignment="Top" Width="205" FontSize="16"/>
+        <TextBox x:Name="скидкас" materialDesign:HintAssist.Hint="Введите скидку" HorizontalAlignment="Left" Height="44" Margin="1066,234,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="205" FontSize="16"/>
+        <TextBox x:Name="количество" materialDesign:HintAssist.Hint="Введите количество" HorizontalAlignment="Left" Height="42" Margin="1066,278,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="205" FontSize="16"/>
+        <TextBox x:Name="жанр" materialDesign:HintAssist.Hint="Введите жанр" HorizontalAlignment="Left" Height="44" Margin="1066,320,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="205" FontSize="16"/>
+        <TextBlock x:Name="exejk7"  HorizontalAlignment="Left" Margin="702,34,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="112" Height="404"/>
+        <TextBlock HorizontalAlignment="Left"  Margin="727,3,0,0" TextWrapping="Wrap" Text="Название" VerticalAlignment="Top" Height="31" Width="Auto" FontFamily="Century Gothic" FontSize="13" RenderTransformOrigin="-0.024,0.377"/>
+
+
+
+    </Grid>
+</Page>

@@ -1,0 +1,56 @@
+﻿<Window x:Class="курсач_попытка_1.ClientEdit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование Клиента" Height="450" Width="800">
+    <Grid>
+        <TabControl x:Name="ClientTabControl" SelectionChanged="ClientTabControl_SelectionChanged">
+            <!-- Вкладка для регистрации нового клиента -->
+            <TabItem Header="Регистрация">
+                <Grid>
+                    <StackPanel Margin="10">
+                        <TextBlock Text="Имя клиента:" FontWeight="Bold"/>
+                        <TextBox x:Name="NewClientNameTextBox"/>
+
+                        <Button Content="Зарегистрировать клиента" Margin="0,20,0,0" Click="RegisterNewClientButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+
+            <!-- Вкладка для редактирования данных клиента -->
+            <TabItem Header="Редактирование">
+                <Grid>
+                    <StackPanel Margin="10">
+                        <TextBlock Text="Введите ID клиента для редактирования:" FontWeight="Bold"/>
+                        <TextBox x:Name="ClientIdInputTextBox" TextChanged="ClientIdInputTextBox_TextChanged"/>
+
+                        <TextBlock Text="ID клиента:" FontWeight="Bold" Margin="10,10,0,0"/>
+                        <TextBox x:Name="ClientIdTextBox" IsReadOnly="True"/>
+
+                        <TextBlock Text="Имя клиента:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="ClientNameTextBox"/>
+
+                        <TextBlock Text="Баллы:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="PointsTextBox"/>
+
+                        <TextBlock Text="Книги:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="BooksTextBox"/>
+
+                        <Button Content="Сохранить изменения" Margin="0,20,0,0" Click="SaveAndCloseButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+
+            <!-- Вкладка для удаления клиента -->
+            <TabItem Header="Удаление">
+                <Grid>
+                    <StackPanel Margin="10">
+                        <TextBlock Text="ID клиента для удаления:" FontWeight="Bold"/>
+                        <TextBox x:Name="DeleteClientIdTextBox"/>
+
+                        <Button Content="Удалить клиента" Margin="0,20,0,0" Click="DeleteClientButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

@@ -1,0 +1,80 @@
+﻿<Window x:Class="курсач_попытка_1.ProductEdit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование Продукта" Height="550" Width="800">
+    <Grid>
+        <TabControl>
+            <!-- Вкладка для редактирования данных продукта -->
+            <TabItem Header="Редактирование">
+                <Grid>
+                    <StackPanel Margin="10">
+                        <TextBlock Text="Введите ID продукта для редактирования:" FontWeight="Bold"/>
+                        <TextBox x:Name="ProductIdInputTextBox" TextChanged="ProductIdInputTextBox_TextChanged"/>
+
+                        <TextBlock Text="ID продукта:" FontWeight="Bold" Margin="10,10,0,0"/>
+                        <TextBox x:Name="ProductIdTextBox" IsReadOnly="True"/>
+
+                        <TextBlock Text="Название:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="ProductNameTextBox"/>
+
+                        <TextBlock Text="Тип продукта:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="ProductTypeTextBox"/>
+
+                        <TextBlock Text="Жанр:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="ProductGenreTextBox"/>
+
+                        <TextBlock Text="Количество:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="ProductQuantityTextBox"/>
+
+                        <TextBlock Text="Стоимость:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="ProductPriceTextBox"/>
+
+                        <TextBlock Text="Скидки:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="ProductDiscountTextBox"/>
+
+                        <Button Content="Сохранить изменения" Margin="0,20,0,0" Click="SaveAndCloseButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+
+            <!-- Вкладка для удаления продукта -->
+            <TabItem Header="Удаление">
+                <Grid>
+                    <StackPanel Margin="10">
+                        <TextBlock Text="ID продукта для удаления:" FontWeight="Bold"/>
+                        <TextBox x:Name="DeleteProductIdTextBox"/>
+
+                        <Button Content="Удалить продукт" Margin="0,20,0,0" Click="DeleteProductButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+
+            <!-- Вкладка для регистрации нового продукта -->
+            <TabItem Header="Добавление">
+                <Grid>
+                    <StackPanel Margin="10">
+                        <TextBlock Text="Название:" FontWeight="Bold"/>
+                        <TextBox x:Name="NewProductNameTextBox"/>
+
+                        <TextBlock Text="Тип продукта:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="NewProductTypeTextBox"/>
+
+                        <TextBlock Text="Жанр:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="NewProductGenreTextBox"/>
+
+                        <TextBlock Text="Количество:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="NewProductQuantityTextBox"/>
+
+                        <TextBlock Text="Стоимость:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="NewProductPriceTextBox"/>
+
+                        <TextBlock Text="Скидки:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="NewProductDiscountTextBox"/>
+
+                        <Button Content="Зарегистрировать продукт" Margin="0,20,0,0" Click="RegisterNewProductButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

@@ -1,0 +1,12 @@
+﻿<Window x:Class="курсач_попытка_1.ReceiptWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Чек" Height="400" Width="600">
+    <Grid>
+        <StackPanel Margin="10">
+            <TextBlock Text="Чек" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center"/>
+            <TextBlock x:Name="ReceiptTextBlock" TextWrapping="Wrap" Margin="10"/>
+            <Button Content="Экспортировать в Word" Width="200" Margin="0,10,0,0" HorizontalAlignment="Center" Click="ExportToWordButton_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

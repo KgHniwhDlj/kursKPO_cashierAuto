@@ -1,0 +1,72 @@
+﻿<Window x:Class="курсач_попытка_1.ProdazhaEdit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование Продажи" Height="600" Width="800">
+    <Grid>
+        <TabControl>
+            <!-- Вкладка для редактирования данных продажи -->
+            <TabItem Header="Редактирование">
+                <Grid>
+                    <StackPanel Margin="10">
+                        <TextBlock Text="Введите ID сделки для редактирования:" FontWeight="Bold"/>
+                        <TextBox x:Name="SaleIdInputTextBox" TextChanged="SaleIdInputTextBox_TextChanged"/>
+
+                        <TextBlock Text="ID сделки:" FontWeight="Bold" Margin="10,10,0,0"/>
+                        <TextBox x:Name="SaleIdTextBox" IsReadOnly="True"/>
+
+                        <TextBlock Text="ID покупателя:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="ClientIdTextBox"/>
+
+                        <TextBlock Text="ID продавца:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="SalesmanIdTextBox"/>
+
+                        <TextBlock Text="Общая стоимость покупки:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="SumTextBox"/>
+
+                        <TextBlock Text="Итоговая сумма:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="ResSumTextBox"/>
+
+                        <TextBlock Text="Дата продажи:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="SaleDateTextBox"/>
+
+                        <TextBlock Text="Книги:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <TextBox x:Name="BooksTextBox"/>
+
+                        <TextBlock Text="Тип взаимодействия:" FontWeight="Bold" Margin="0,10,0,0"/>
+                        <ComboBox x:Name="InteractionTypeComboBox" SelectionChanged="InteractionTypeComboBox_SelectionChanged">
+                            <ComboBoxItem Content="Продажа"/>
+                            <ComboBoxItem Content="Возврат"/>
+                            <ComboBoxItem Content="Продажа (возвращена)"/>
+                        </ComboBox>
+
+                        <Button Content="Сохранить изменения" Margin="0,20,0,0" Click="SaveAndCloseButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+
+            <!-- Вкладка для удаления продажи -->
+            <TabItem Header="Удаление">
+                <Grid>
+                    <StackPanel Margin="10">
+                        <TextBlock Text="ID сделки для удаления:" FontWeight="Bold"/>
+                        <TextBox x:Name="DeleteSaleIdTextBox"/>
+
+                        <Button Content="Удалить продажу" Margin="0,20,0,0" Click="DeleteSaleButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+
+            <!-- Вкладка для экспорта данных в Excel -->
+            <TabItem Header="Экспорт">
+                <Grid>
+                    <StackPanel Margin="10">
+                        <TextBlock Text="Выберите путь для сохранения файла:" FontWeight="Bold"/>
+                        <Button Content="Выбрать путь" Margin="0,10,0,0" Click="SelectFilePathButton_Click"/>
+                        <TextBox x:Name="ExportFilePathTextBox" IsReadOnly="True"/>
+                        <Button Content="Экспортировать данные в Excel" Margin="0,20,0,0" Click="ExportToExcelButton_Click"/>
+                    </StackPanel>
+                </Grid>
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

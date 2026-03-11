@@ -1,0 +1,77 @@
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\курсач попытка 1.exe.config
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\курсач попытка 1.exe
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\курсач попытка 1.pdb
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\MaterialDesignColors.dll
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\MaterialDesignThemes.Wpf.dll
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\Microsoft.Xaml.Behaviors.dll
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\MaterialDesignColors.pdb
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\MaterialDesignThemes.Wpf.pdb
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\MaterialDesignThemes.Wpf.xml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\Microsoft.Xaml.Behaviors.pdb
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\Microsoft.Xaml.Behaviors.xml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\курсач попытка 1.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\MainWindow.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\App.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\курсач попытка 1_MarkupCompile.cache
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\курсач попытка 1_MarkupCompile.lref
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\App.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\MainWindow.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\курсач попытка 1.g.resources
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\курсач_попытка_1.Properties.Resources.resources
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\курсач попытка 1.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\курсач попытка 1.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\______ _.6EAC2E21.Up2Date
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\курсач попытка 1.exe
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\курсач попытка 1.pdb
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\авторизация.db
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\EntityFramework.dll
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\System.Data.SQLite.dll
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\EntityFramework.xml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\bin\Debug\System.Data.SQLite.xml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\регистрация.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\регистрация1.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\регистрация.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\регистрация1.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage1.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminWindow.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage1.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminWindow.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage2.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage3.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage2.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage3.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage4.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage5.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage51.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage4.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage5.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage51.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage21.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPage21.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserPage1.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserPage2.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserPage3.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserPage4.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserWin.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserPage1.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserPage2.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserPage3.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserPage4.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserWin.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\ProdazhaEdit.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\ProdazhaEdit.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\ClientEdit.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\ClientEdit.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserEdit.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\UserEdit.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\ProductEdit.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPageSkladik.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\ProductEdit.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\AdminPageSkladik.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\ReceiptWindow.baml
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\ReceiptWindow.g.cs
+C:\Users\HP\source\repos\курсач попытка 1\курсач попытка 1\obj\Debug\курсач попытка 1.exe.config
